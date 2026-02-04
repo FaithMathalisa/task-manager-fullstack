@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Task Manager</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Dark mode toggle -->
+  <button id="darkToggle" title="Toggle dark mode">🌙</button>
+
+  <div class="container">
+    <h1>Task Manager</h1>
+
+    <!-- Message of the day -->
+    <div class="motd">
+      Stay focused. Small wins every day 💪
+    </div>
+
+    <!-- Task form -->
+    <form id="taskForm">
+      <input
+        type="text"
+        id="taskInput"
+        placeholder="Task name (e.g. Go to work)"
+        required
+      >
+
+      <select id="prioritySelect">
+        <option value="Normal">Normal priority</option>
+        <option value="High">High priority</option>
+      </select>
+
+      <select id="categorySelect">
+        <option value="Work">Work</option>
+        <option value="Personal">Personal</option>
+        <option value="Other">Other</option>
+      </select>
+
+      <input
+        type="date"
+        id="dateInput"
+      >
+
+      <button type="submit">Add Task</button>
+    </form>
+
+    <!-- Filters -->
+    <div class="filters">
+      <button onclick="setFilter('All')">All</button>
+      <button onclick="setFilter('High')">High</button>
+      <button onclick="setFilter('Finished')">Finished</button>
+      <button onclick="setFilter('Trash')">Trash</button>
+    </div>
+
+    <!-- Task list -->
+    <ul id="taskList"></ul>
+  </div>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
+
